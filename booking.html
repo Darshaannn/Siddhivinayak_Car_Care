@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Book A Service | Siddhivinayak Car Care</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,300;0,700;1,300;1,700&display=swap"
+        rel="stylesheet" />
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "background": "#050505",
+                        "surface": "#111111",
+                        "primary": "#E60023",
+                        "secondary": "#FABD00",
+                        "on-surface": "#E5E2E1",
+                        "outline": "#AF8784",
+                        "surface-container": "#1C1B1B",
+                        "surface-container-high": "#2A2A2A"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif Display", "serif"],
+                        "body": ["Noto Serif Display", "serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-background text-foreground font-light overflow-x-hidden selection:bg-primary selection:text-white">
+
+    <!-- Conversion Offer Strip -->
+    <div class="bg-secondary text-background py-2 text-center overflow-hidden relative z-[1002]">
+        <div class="flex items-center justify-center gap-3 animate-pulse">
+            <span class="material-symbols-outlined text-sm font-bold">local_fire_department</span>
+            <span class="text-[10px] font-headline font-bold uppercase tracking-[0.2em]">FREE CAR INSPECTION THIS WEEK -
+                VALID FOR FIRST 20 BOOKINGS</span>
+            <span class="material-symbols-outlined text-sm font-bold">local_fire_department</span>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header id="main-header"
+        class="fixed top-0 w-full z-50 bg-background/50 backdrop-blur-xl border-b border-white/5 transition-all duration-500">
+        <nav class="flex justify-between items-center px-6 py-5 max-w-7xl mx-auto">
+            <div class="flex items-center gap-2 group cursor-pointer">
+                <a href="index.html"
+                    class="text-2xl font-headline font-light tracking-tighter text-white italic group-hover:text-primary transition-colors">
+                    Siddhivinayak <span class="text-primary italic">Car Care</span>
+                </a>
+            </div>
+            <div class="hidden md:flex items-center gap-10 font-headline uppercase tracking-widest text-xs font-light">
+                <a class="text-white/60 hover:text-white transition-colors" href="index.html">Home</a>
+                <a class="text-white/60 hover:text-white transition-colors" href="services.html">Services</a>
+                <a class="text-white/60 hover:text-white transition-colors" href="about.html">About</a>
+                <a class="text-white/60 hover:text-white transition-colors" href="reviews.html">Reviews</a>
+                <a class="text-white/60 hover:text-white transition-colors" href="contact.html">Contact</a>
+            </div>
+            <div class="flex items-center gap-6">
+                <button class="material-symbols-outlined text-white/80 hover:text-primary transition-all duration-300"
+                    style="font-variation-settings: 'opsz' 40">mail</button>
+                <button
+                    class="bg-primary hover:bg-red-700 text-white px-7 py-3 rounded-full font-headline font-light text-sm tracking-tighter transition-all hover:scale-105 active:scale-95 shadow-2xl shadow-primary/20">
+                    BOOK SERVICE
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-24 pb-20 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+
+            <!-- Left Info Section -->
+            <div class="reveal-up opacity-0 lg:sticky lg:top-32">
+                <div
+                    class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary/10 border border-secondary/20 mb-8">
+                    <span
+                        class="text-[10px] font-headline font-light text-secondary tracking-widest uppercase">Precision
+                        Performance Engineering</span>
+                </div>
+
+                <h1
+                    class="text-7xl md:text-8xl font-headline font-light tracking-tighter leading-[0.85] mb-8 text-white uppercase">
+                    ENGINEERED<br />
+                    <span class="text-primary">EXCELLENCE</span>
+                </h1>
+
+                <p class="text-lg text-white/40 max-w-md mb-12 font-light leading-relaxed">
+                    Secure your slot for elite automotive care. From ceramic coatings to mechanical overhauls, we
+                    recalibrate your driving experience.
+                </p>
+
+                <div class="grid grid-cols-2 gap-6 mb-12">
+                    <div class="p-8 bg-surface rounded-3xl border-l-4 border-primary">
+                        <div class="text-4xl font-headline font-light text-white mb-1">4.9/5</div>
+                        <div class="text-[10px] uppercase font-light text-white/30 tracking-[0.2em]">Customer Rating
+                        </div>
+                    </div>
+                    <div class="p-8 bg-surface rounded-3xl border-l-4 border-secondary">
+                        <div class="text-4xl font-headline font-light text-white mb-1">2k+</div>
+                        <div class="text-[10px] uppercase font-light text-white/30 tracking-[0.2em]">Cars Restored</div>
+                    </div>
+                </div>
+
+                <div class="rounded-[3rem] overflow-hidden border border-white/10 shadow-2xl">
+                    <img alt="High Performance Engine"
+                        class="w-full grayscale hover:grayscale-0 transition-all duration-1000 rotate-[-5deg] scale-110"
+                        src="luxury_car_engine_high_detail_1774679867335.png" />
+                </div>
+            </div>
+
+            <!-- Booking Form Section -->
+            <div class="reveal-up opacity-0 bg-surface p-10 md:p-16 rounded-[4rem] border border-white/5 shadow-3xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+                    <div class="space-y-3">
+                        <label
+                            class="text-[10px] font-headline font-light text-white/30 tracking-widest uppercase ml-4">Full
+                            Name</label>
+                        <input type="text" placeholder="John Wick"
+                            class="w-full bg-white/5 border-none rounded-2xl p-5 text-white placeholder:text-white/10 focus:ring-1 focus:ring-primary transition-all outline-none" />
+                    </div>
+                    <div class="space-y-3">
+                        <label
+                            class="text-[10px] font-headline font-light text-white/30 tracking-widest uppercase ml-4">Phone
+                            Number</label>
+                        <input type="tel" placeholder="+91 98765 43210"
+                            class="w-full bg-white/5 border-none rounded-2xl p-5 text-white placeholder:text-white/10 focus:ring-1 focus:ring-primary transition-all outline-none" />
+                    </div>
+                    <div class="space-y-3">
+                        <label
+                            class="text-[10px] font-headline font-light text-white/30 tracking-widest uppercase ml-4">Car
+                            Model / Make</label>
+                        <input type="text" placeholder="Porsche 911 GT3"
+                            class="w-full bg-white/5 border-none rounded-2xl p-5 text-white placeholder:text-white/10 focus:ring-1 focus:ring-primary transition-all outline-none" />
+                    </div>
+                    <div class="space-y-3">
+                        <label
+                            class="text-[10px] font-headline font-light text-white/30 tracking-widest uppercase ml-4">Service
+                            Category</label>
+                        <select
+                            class="w-full bg-white/5 border-none rounded-2xl p-5 text-white focus:ring-1 focus:ring-primary transition-all outline-none appearance-none">
+                            <option>Diagnostics & Tuning</option>
+                            <option>Aesthetic Restoration</option>
+                            <option>Engine Recovery</option>
+                            <option>Annual Maintenance</option>
+                        </select>
+                    </div>
+                    <div class="space-y-3">
+                        <label
+                            class="text-[10px] font-headline font-light text-white/30 tracking-widest uppercase ml-4">Preferred
+                            Date</label>
+                        <input type="date"
+                            class="w-full bg-white/5 border-none rounded-2xl p-5 text-white focus:ring-1 focus:ring-primary transition-all outline-none [color-scheme:dark]" />
+                    </div>
+                    <div class="space-y-3">
+                        <label
+                            class="text-[10px] font-headline font-light text-white/30 tracking-widest uppercase ml-4">Preferred
+                            Time</label>
+                        <input type="time"
+                            class="w-full bg-white/5 border-none rounded-2xl p-5 text-white focus:ring-1 focus:ring-primary transition-all outline-none [color-scheme:dark]" />
+                    </div>
+                </div>
+
+                <div class="mb-12">
+                    <label
+                        class="text-[10px] font-headline font-light text-white/30 tracking-widest uppercase ml-4 mb-6 block">Service
+                        Protocol</label>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <button
+                            class="protocol-btn group p-8 rounded-[2rem] border-2 border-primary bg-primary/5 flex flex-col items-center gap-4 transition-all"
+                            data-active="true">
+                            <span
+                                class="material-symbols-outlined text-primary text-4xl group-hover:scale-110 transition-transform">home_repair_service</span>
+                            <span class="font-headline font-light text-sm tracking-tight">Doorstep Pickup</span>
+                        </button>
+                        <button
+                            class="protocol-btn group p-8 rounded-[2rem] border-2 border-white/5 bg-white/5 flex flex-col items-center gap-4 transition-all hover:bg-white/10"
+                            data-active="false">
+                            <span
+                                class="material-symbols-outlined text-white/50 text-4xl group-hover:scale-110 transition-transform">warehouse</span>
+                            <span
+                                class="font-headline font-light text-sm tracking-tight text-white/50 group-hover:text-white">In-Workshop
+                                Visit</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="flex items-center gap-2 text-secondary animate-pulse px-4">
+                        <span class="material-symbols-outlined text-sm">bolt</span>
+                        <span class="text-[10px] font-headline uppercase tracking-widest">Slots filling fast today (Only
+                            3 left)</span>
+                    </div>
+                    <div class="mb-4 text-center">
+                        <span
+                            class="text-[10px] font-headline font-bold text-secondary uppercase tracking-widest animate-pulse">⚡
+                            Limited slots available today</span>
+                    </div>
+                    <button
+                        class="w-full btn-precision py-7 rounded-3xl font-headline font-light text-xl tracking-[0.1em] uppercase flex items-center justify-center gap-4">
+                        <span class="material-symbols-outlined">calendar_today</span>
+                        INITIALIZE BOOKING
+                    </button>
+                    <p
+                        class="text-center text-[10px] font-headline font-light text-white/50 tracking-widest uppercase mt-4">
+                        <span class="text-secondary font-bold">✦</span> Instant confirmation on WhatsApp
+                    </p>
+                    <button
+                        class="w-full bg-transparent border border-white/10 py-5 rounded-3xl font-headline font-light text-sm tracking-tighter hover:bg-white/5 transition-all text-white/60 flex items-center justify-center gap-3">
+                        <span class="material-symbols-outlined text-secondary">chat</span>
+                        PRIORITY SUPPORT VIA WHATSAPP
+                    </button>
+                </div>
+
+                <div class="mt-10 p-5 rounded-2xl bg-white/5 border border-white/5 flex items-center gap-4">
+                    <span class="material-symbols-outlined text-secondary">check_circle</span>
+                    <p class="text-[10px] font-light text-white/40 tracking-widest leading-none">INSTANT CONFIRMATION
+                        WILL BE SENT UPON SUBMISSION.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Service Suite Section -->
+        <div class="max-w-7xl mx-auto mt-40">
+            <div class="flex items-center gap-8 mb-20 reveal-up opacity-0">
+                <h2 class="text-4xl font-headline font-light text-white tracking-widest uppercase">THE SERVICE SUITE
+                </h2>
+                <div class="flex-1 h-px bg-white/10"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div
+                    class="reveal-up opacity-0 lg:col-span-2 bento-card p-12 bg-surface rounded-[3rem] border border-white/5 group relative overflow-hidden">
+                    <div class="absolute right-0 top-0 w-64 h-64 bg-primary/5 rounded-full blur-[100px]"></div>
+                    <span class="material-symbols-outlined text-secondary text-5xl mb-8">shield_with_heart</span>
+                    <h3 class="text-3xl font-headline font-light text-white mb-4">CERAMIC SHIELD PRO</h3>
+                    <p class="text-white/40 font-light leading-relaxed max-w-xl">Military-grade protection for your
+                        vehicle's paintwork. 9H hardness, hydrophobic properties, and mirror-finish clarity that lasts
+                        years.</p>
+                </div>
+
+                <div
+                    class="reveal-up opacity-0 bg-primary p-12 rounded-[3.5rem] flex flex-col justify-between group cursor-pointer shadow-3xl shadow-primary/20">
+                    <span class="material-symbols-outlined text-white text-5xl">bolt</span>
+                    <div>
+                        <h3 class="text-3xl font-headline font-light text-white mb-4">DIAGNOSTIC<br />TUNING</h3>
+                        <a href="#"
+                            class="flex items-center gap-4 text-white font-headline font-light uppercase tracking-widest text-xs group-hover:gap-6 transition-all">
+                            LEARN MORE <span class="material-symbols-outlined">east</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#050505] pt-32 pb-12 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-24 mb-32">
+            <div class="md:col-span-2">
+                <span class="text-4xl font-headline font-light text-white italic tracking-tighter mb-10 block">
+                    SV<span class="text-primary not-italic">CC.</span>
+                </span>
+                <div class="flex gap-10">
+                    <a class="text-white/40 hover:text-primary transition-colors font-headline font-light tracking-[0.2em] text-xs"
+                        href="#">INSTA</a>
+                    <a class="text-white/40 hover:text-primary transition-colors font-headline font-light tracking-[0.2em] text-xs"
+                        href="#">FACEBOOK</a>
+                </div>
+            </div>
+            <div>
+                <h5 class="font-headline font-light text-white uppercase tracking-widest text-xs mb-10">Navigate</h5>
+                <ul class="space-y-4 font-light text-white/40">
+                    <li><a class="hover:text-white transition-colors" href="index.html">Home</a></li>
+                    <li><a class="hover:text-white transition-colors" href="services.html">Services</a></li>
+                    <li><a class="hover:text-white transition-colors" href="about.html">About</a></li>
+                    <li><a class="hover:text-white transition-colors" href="reviews.html">Reviews</a></li>
+                    <li><a class="hover:text-white transition-colors" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-headline font-light text-white uppercase tracking-widest text-xs mb-10">Workshop</h5>
+                <p class="text-white/30 text-xs mb-6 font-light leading-relaxed">Plot No. 42, Engineering
+                    Cluster,<br />Automotive Zone, MH 400001</p>
+                <p class="text-secondary text-[10px] font-light uppercase tracking-widest">OPEN: 09:00 - 21:00</p>
+            </div>
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto py-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex gap-12">
+                <a class="text-[10px] text-white/20 font-headline uppercase tracking-[0.3em] font-light hover:text-white transition-colors"
+                    href="#">Privacy Protocol</a>
+                <a class="text-[10px] text-white/20 font-headline uppercase tracking-[0.3em] font-light hover:text-white transition-colors"
+                    href="#">Terms of Use</a>
+            </div>
+            <p class="text-[10px] text-white/20 font-headline uppercase tracking-[0.3em] font-light">© 2026
+                Siddhivinayak Car Care. System Online.</p>
+        </div>
+
+        <!-- Local SEO Anchors -->
+        <div class="max-w-7xl mx-auto px-6 py-8 flex flex-wrap gap-4 justify-center opacity-20">
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Car Service in Chikhali</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">•</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Garage in Talawade</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">•</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Car Repair Pune</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">•</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Multibrand Workshop PCMC</span>
+        </div>
+    </footer>
+
+    <!-- Sticky Bottom Conversion Bar -->
+    <div
+        class="fixed bottom-6 left-6 right-6 z-[100] md:bottom-10 lg:left-auto lg:right-10 lg:w-96 select-none text-center">
+        <div
+            class="bg-background/80 backdrop-blur-2xl border border-white/10 p-3 rounded-[2rem] shadow-4xl flex items-center justify-between gap-3">
+            <a href="tel:+919970745411"
+                class="flex-1 flex items-center justify-center gap-2 bg-white/5 hover:bg-white/10 text-white py-4 rounded-2xl transition-all active:scale-95">
+                <span class="material-symbols-outlined text-xl">call</span>
+                <span
+                    class="text-[10px] font-headline font-light tracking-widest uppercase hidden md:inline">Call</span>
+            </a>
+            <a href="https://wa.me/919970745411?text=I%20want%20to%20book%20a%20service%20for%20my%20car"
+                target="_blank"
+                class="flex-1 flex items-center justify-center gap-2 bg-green-500 hover:bg-green-600 text-white py-4 rounded-2xl transition-all active:scale-95">
+                <span class="material-symbols-outlined text-xl">chat</span>
+                <span
+                    class="text-[10px] font-headline font-light tracking-widest uppercase hidden md:inline">WhatsApp</span>
+            </a>
+            <a href="booking.html"
+                class="flex-[1.5] flex items-center justify-center gap-2 bg-primary hover:bg-red-700 text-white py-4 rounded-2xl transition-all active:scale-95">
+                <span class="material-symbols-outlined text-xl">calendar_today</span>
+                <span class="text-[10px] font-headline font-light tracking-widest uppercase">Book Service</span>
+            </a>
+        </div>
+        <p class="mt-3 text-[9px] font-headline font-light text-white/30 tracking-[0.2em] uppercase leading-relaxed">
+            <span class="text-secondary font-bold">⚡ BOOK IN 10 SECONDS ON WHATSAPP</span><br />Instant confirmation for
+            Chikhali & Pune area.
+        </p>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        // Protocol Button Interaction
+        const btns = document.querySelectorAll('.protocol-btn');
+        btns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                btns.forEach(b => {
+                    b.classList.remove('border-primary', 'bg-primary/5');
+                    b.classList.add('border-white/5', 'bg-white/5');
+                    b.querySelector('span:first-child').classList.remove('text-primary');
+                    b.querySelector('span:first-child').classList.add('text-white/50');
+                    b.querySelector('span:last-child').classList.remove('text-white');
+                    b.querySelector('span:last-child').classList.add('text-white/50');
+                });
+                btn.classList.add('border-primary', 'bg-primary/5');
+                btn.classList.remove('border-white/5', 'bg-white/5');
+                btn.querySelector('span:first-child').classList.add('text-primary');
+                btn.querySelector('span:first-child').classList.remove('text-white/50');
+                btn.querySelector('span:last-child').classList.add('text-white');
+                btn.querySelector('span:last-child').classList.remove('text-white/50');
+            });
+        });
+    </script>
+</body>
+
+</html>

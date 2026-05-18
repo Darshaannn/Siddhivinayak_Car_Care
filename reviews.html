@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Customer Reviews | Siddhivinayak Car Care</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,300;0,700;1,300;1,700&display=swap"
+        rel="stylesheet" />
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "background": "#050505",
+                        "surface": "#111111",
+                        "primary": "#E60023",
+                        "secondary": "#FABD00",
+                        "on-surface": "#E5E2E1",
+                        "outline": "#AF8784",
+                        "surface-container": "#1C1B1B",
+                        "surface-container-high": "#2A2A2A"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif Display", "serif"],
+                        "body": ["Noto Serif Display", "serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-background text-foreground font-light overflow-x-hidden selection:bg-primary selection:text-white">
+
+    <!-- Conversion Offer Strip -->
+    <div class="bg-secondary text-background py-2 text-center overflow-hidden relative z-[1002]">
+        <div class="flex items-center justify-center gap-3 animate-pulse">
+            <span class="material-symbols-outlined text-sm font-bold">local_fire_department</span>
+            <span class="text-[10px] font-headline font-bold uppercase tracking-[0.2em]">FREE CAR INSPECTION THIS WEEK -
+                VALID FOR FIRST 20 BOOKINGS</span>
+            <span class="material-symbols-outlined text-sm font-bold">local_fire_department</span>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header id="main-header"
+        class="fixed top-8 w-full z-50 bg-background/50 backdrop-blur-xl border-b border-white/5 transition-all duration-500">
+        <nav class="flex justify-between items-center px-6 py-5 max-w-7xl mx-auto">
+            <div class="flex items-center gap-2 group cursor-pointer">
+                <a href="index.html"
+                    class="text-2xl font-headline font-light tracking-tighter text-white italic group-hover:text-primary transition-colors">
+                    Siddhivinayak <span class="text-primary italic">Car Care</span>
+                </a>
+            </div>
+            <div class="hidden md:flex items-center gap-10 font-headline uppercase tracking-widest text-xs font-light">
+                <a class="text-white/60 hover:text-white transition-colors" href="index.html">Home</a>
+                <a class="text-white/60 hover:text-white transition-colors" href="services.html">Services</a>
+                <a class="text-white/60 hover:text-white transition-colors" href="about.html">About</a>
+                <a class="text-primary" href="reviews.html">Reviews</a>
+                <a class="text-white/60 hover:text-white transition-colors" href="contact.html">Contact</a>
+            </div>
+            <div class="flex items-center gap-6">
+                <button class="material-symbols-outlined text-white/80 hover:text-primary transition-all duration-300"
+                    style="font-variation-settings: 'opsz' 40">mail</button>
+                <a href="booking.html"
+                    class="bg-primary hover:bg-red-700 text-white px-7 py-3 rounded-full font-headline font-light text-sm tracking-tighter transition-all hover:scale-105 active:scale-95 shadow-2xl shadow-primary/20">
+                    BOOK SERVICE
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-24 pb-40">
+        <!-- Reviews Hero -->
+        <section class="max-w-7xl mx-auto px-6 mb-32">
+            <div class="reveal-up opacity-0">
+                <div class="flex items-center gap-3 mb-8">
+                    <span class="text-[10px] font-headline font-light text-white/30 tracking-[0.4em] uppercase">VERIFIED
+                        PERFORMANCE</span>
+                </div>
+                <h1
+                    class="text-7xl md:text-9xl font-headline font-light tracking-tighter leading-[0.85] text-white uppercase mb-10">
+                    Precision<br />
+                    <span class="text-primary italic">Proof.</span>
+                </h1>
+                <p class="text-xl text-white/40 max-w-2xl font-light leading-relaxed">
+                    Don't just take our word for it. Witness the technical excellence and customer satisfaction that
+                    defines Siddhivinayak Car Care.
+                </p>
+            </div>
+        </section>
+
+        <!-- Video Showcase -->
+        <section class="max-w-7xl mx-auto px-6 mb-40">
+            <div class="reveal-up opacity-0 mb-16">
+                <h2 class="text-4xl font-headline font-light text-white uppercase tracking-tighter mb-4 italic">Showcase
+                    <span class="text-primary">Cinema</span>
+                </h2>
+                <div class="w-20 h-1 bg-primary"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div
+                    class="reveal-up opacity-0 rounded-[3rem] overflow-hidden border border-white/5 bg-surface aspect-video relative group flex items-center justify-center cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1542362567-b054cc42695e?q=80&w=2070&auto=format&fit=crop"
+                        class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-1000 grayscale group-hover:grayscale-0">
+                    <div
+                        class="relative z-10 w-20 h-20 rounded-full border-2 border-white/20 flex items-center justify-center backdrop-blur-md group-hover:bg-primary group-hover:border-primary transition-all">
+                        <span class="material-symbols-outlined text-white text-3xl">play_arrow</span>
+                    </div>
+                    <div class="absolute bottom-10 left-10 z-10">
+                        <h4 class="text-xl font-headline font-light text-white uppercase">Ceramic Coating Process</h4>
+                        <p class="text-xs text-secondary font-light tracking-widest uppercase mt-1">4K Walkthrough</p>
+                    </div>
+                </div>
+
+                <div
+                    class="reveal-up opacity-0 rounded-[3rem] overflow-hidden border border-white/5 bg-surface aspect-video relative group flex items-center justify-center cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=2074&auto=format&fit=crop"
+                        class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-1000 grayscale group-hover:grayscale-0">
+                    <div
+                        class="relative z-10 w-20 h-20 rounded-full border-2 border-white/20 flex items-center justify-center backdrop-blur-md group-hover:bg-primary group-hover:border-primary transition-all">
+                        <span class="material-symbols-outlined text-white text-3xl">play_arrow</span>
+                    </div>
+                    <div class="absolute bottom-10 left-10 z-10">
+                        <h4 class="text-xl font-headline font-light text-white uppercase">Engine Restoration</h4>
+                        <p class="text-xs text-secondary font-light tracking-widest uppercase mt-1">Behind the Machine
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Before/After Multi-Stage -->
+        <section class="py-40 bg-surface-container relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-8 reveal-up opacity-0">
+                    <div>
+                        <h2 class="text-4xl font-headline font-light text-white uppercase tracking-tighter mb-4">
+                            Precision Restoration</h2>
+                        <div class="w-20 h-1 bg-primary"></div>
+                    </div>
+                    <div class="text-[10px] font-headline font-light text-white/20 tracking-widest uppercase italic">
+                        Before & After Case Studies</div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-20">
+                    <div class="reveal-up opacity-0">
+                        <div class="relative rounded-[3rem] overflow-hidden border border-white/10 group mb-8">
+                            <div class="flex">
+                                <div class="w-1/2 relative group-hover:w-[40%] transition-all duration-700">
+                                    <div
+                                        class="absolute top-6 left-6 z-10 px-4 py-1.5 rounded-full bg-black/50 backdrop-blur-md text-[10px] font-headline font-light text-white/60 tracking-widest uppercase">
+                                        BEFORE</div>
+                                    <img src="https://images.unsplash.com/photo-1599812182397-3206a0a52df2?q=80&w=2070&auto=format&fit=crop"
+                                        class="w-full h-[400px] object-cover grayscale">
+                                </div>
+                                <div
+                                    class="w-1/2 relative group-hover:w-[60%] transition-all duration-700 border-l-2 border-primary">
+                                    <div
+                                        class="absolute top-6 right-6 z-10 px-4 py-1.5 rounded-full bg-primary/80 backdrop-blur-md text-[10px] font-headline font-light text-white tracking-widest uppercase font-light">
+                                        AFTER</div>
+                                    <img src="https://images.unsplash.com/photo-1599812182397-3206a0a52df2?q=80&w=2070&auto=format&fit=crop"
+                                        class="w-full h-[400px] object-cover filter brightness-125">
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="text-2xl font-headline font-light text-white uppercase mb-2">High-Gloss Restoration
+                        </h4>
+                        <p class="text-sm text-white/40 font-light italic">3-Stage Rubbing & Polishing for an Audi A6.
+                        </p>
+                    </div>
+
+                    <div class="reveal-up opacity-0">
+                        <div class="relative rounded-[3rem] overflow-hidden border border-white/10 group mb-8">
+                            <div class="flex">
+                                <div class="w-1/2 relative group-hover:w-[40%] transition-all duration-700">
+                                    <div
+                                        class="absolute top-6 left-6 z-10 px-4 py-1.5 rounded-full bg-black/50 backdrop-blur-md text-[10px] font-headline font-light text-white/60 tracking-widest uppercase">
+                                        BEFORE</div>
+                                    <img src="https://images.unsplash.com/photo-1506469717960-53318ae7edee?q=80&w=2070&auto=format&fit=crop"
+                                        class="w-full h-[400px] object-cover grayscale blur-sm">
+                                </div>
+                                <div
+                                    class="w-1/2 relative group-hover:w-[60%] transition-all duration-700 border-l-2 border-primary">
+                                    <div
+                                        class="absolute top-6 right-6 z-10 px-4 py-1.5 rounded-full bg-primary/80 backdrop-blur-md text-[10px] font-headline font-light text-white tracking-widest uppercase font-light">
+                                        AFTER</div>
+                                    <img src="https://images.unsplash.com/photo-1506469717960-53318ae7edee?q=80&w=2070&auto=format&fit=crop"
+                                        class="w-full h-[400px] object-cover">
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="text-2xl font-headline font-light text-white uppercase mb-2">Denting & Painting</h4>
+                        <p class="text-sm text-white/40 font-light italic">Structural fix for a BMW 5 Series.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Grid -->
+        <section class="py-40 px-6">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex items-center gap-8 mb-32 reveal-up opacity-0">
+                    <h2 class="text-5xl font-headline font-light text-white uppercase tracking-tighter italic">Voice of
+                        <span class="text-primary italic">Drivers</span>
+                    </h2>
+                    <div class="flex-1 h-px bg-white/5"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div
+                        class="reveal-up opacity-0 bg-surface p-12 rounded-[3.5rem] border border-white/5 flex flex-col justify-between group hover:border-primary/20 transition-all">
+                        <div>
+                            <div class="flex gap-1 text-secondary mb-8">
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                            </div>
+                            <p class="text-lg text-white/60 font-light leading-relaxed mb-10 italic">"The diagnostic
+                                speed here is unmatched. They identified an ECU issue that two other shops missed. Pure
+                                engineering brilliance."</p>
+                        </div>
+                        <div class="flex items-center gap-5">
+                            <div
+                                class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary font-headline font-light">
+                                RK</div>
+                            <div>
+                                <h5 class="text-white font-headline font-light text-sm uppercase">Rahul K.</h5>
+                                <p class="text-[10px] text-white/20 uppercase font-light tracking-widest mt-1">Mercedes
+                                    E-Class Owner</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="reveal-up opacity-0 bg-surface p-12 rounded-[3.5rem] border border-white/5 flex flex-col justify-between group hover:border-primary/20 transition-all">
+                        <div>
+                            <div class="flex gap-1 text-secondary mb-8">
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                            </div>
+                            <p class="text-lg text-white/60 font-light leading-relaxed mb-10 italic">"Best ceramic
+                                coating in Pune. My car looks better than when I first drove it out of the showroom.
+                                Highly professional."</p>
+                        </div>
+                        <div class="flex items-center gap-5">
+                            <div
+                                class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary font-headline font-light">
+                                AS</div>
+                            <div>
+                                <h5 class="text-white font-headline font-light text-sm uppercase">Anish S.</h5>
+                                <p class="text-[10px] text-white/20 uppercase font-light tracking-widest mt-1">Audi A4
+                                    Owner</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="reveal-up opacity-0 bg-surface p-12 rounded-[3.5rem] border border-white/5 flex flex-col justify-between group hover:border-primary/20 transition-all">
+                        <div>
+                            <div class="flex gap-1 text-secondary mb-8">
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                            </div>
+                            <p class="text-lg text-white/60 font-light leading-relaxed mb-10 italic">"Transparent
+                                pricing and incredibly fast delivery. They processed my insurance claim seamlessly after
+                                a minor dent."</p>
+                        </div>
+                        <div class="flex items-center gap-5">
+                            <div
+                                class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary font-headline font-light">
+                                PP</div>
+                            <div>
+                                <h5 class="text-white font-headline font-light text-sm uppercase">Priya P.</h5>
+                                <p class="text-[10px] text-white/20 uppercase font-light tracking-widest mt-1">Honda
+                                    City
+                                    Owner</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#050505] pt-32 pb-12 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-24 mb-32">
+            <div class="md:col-span-2">
+                <span class="text-4xl font-headline font-light text-white italic tracking-tighter mb-10 block">
+                    SV<span class="text-primary not-italic">CC.</span>
+                </span>
+                <p class="text-white/30 text-lg font-light leading-relaxed max-w-sm">
+                    Verified excellence and precision performance engineering. Join Pune's elite circle of drivers.
+                </p>
+            </div>
+            <div>
+                <h5 class="font-headline font-light text-white uppercase tracking-widest text-[10px] mb-10">Quick Links
+                </h5>
+                <ul class="space-y-4 text-sm font-light text-white/40">
+                    <li><a class="hover:text-white transition-colors" href="index.html">Home</a></li>
+                    <li><a class="hover:text-white transition-colors" href="services.html">Services</a></li>
+                    <li><a class="hover:text-white transition-colors" href="about.html">About</a></li>
+                    <li><a class="text-white hover:text-white transition-colors" href="reviews.html">Reviews</a></li>
+                    <li><a class="hover:text-white transition-colors" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-headline font-light text-white uppercase tracking-widest text-[10px] mb-10">Workshop
+                </h5>
+                <p class="text-white/30 text-[10px] mb-6 font-light leading-relaxed">Chikhali Spine Road, Pune</p>
+                <p class="text-white font-headline font-light text-sm">+91 99707 45411</p>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex gap-12 text-center md:text-left">
+                <a class="text-[10px] text-white/20 font-headline uppercase tracking-[0.3em] font-light hover:text-white transition-colors"
+                    href="#">Privacy Protocol</a>
+                <a class="text-[10px] text-white/20 font-headline uppercase tracking-[0.3em] font-light hover:text-white transition-colors"
+                    href="#">Terms of Use</a>
+            </div>
+            <p class="text-[10px] text-white/20 font-headline uppercase tracking-[0.3em] font-light">© 2026
+                Siddhivinayak Car Care. Precision Proof.</p>
+        </div>
+
+        <!-- Local SEO Anchors -->
+        <div class="max-w-7xl mx-auto px-6 py-8 flex flex-wrap gap-4 justify-center opacity-20">
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Car Service in Chikhali</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">•</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Garage in Talawade</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">•</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Car Repair Pune</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">•</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Multibrand Workshop PCMC</span>
+        </div>
+    </footer>
+
+    <!-- Sticky Bottom Conversion Bar -->
+    <div
+        class="fixed bottom-6 left-6 right-6 z-[100] md:bottom-10 lg:left-auto lg:right-10 lg:w-96 select-none text-center">
+        <div
+            class="bg-background/80 backdrop-blur-2xl border border-white/10 p-3 rounded-[2rem] shadow-4xl flex items-center justify-between gap-3">
+            <a href="tel:+919970745411"
+                class="flex-1 flex items-center justify-center gap-2 bg-white/5 hover:bg-white/10 text-white py-4 rounded-2xl transition-all active:scale-95">
+                <span class="material-symbols-outlined text-xl">call</span>
+                <span
+                    class="text-[10px] font-headline font-light tracking-widest uppercase hidden md:inline">Call</span>
+            </a>
+            <a href="https://wa.me/919970745411?text=I%20want%20to%20book%20a%20service%20for%20my%20car"
+                target="_blank"
+                class="flex-1 flex items-center justify-center gap-2 bg-green-500 hover:bg-green-600 text-white py-4 rounded-2xl transition-all active:scale-95">
+                <span class="material-symbols-outlined text-xl">chat</span>
+                <span
+                    class="text-[10px] font-headline font-light tracking-widest uppercase hidden md:inline">WhatsApp</span>
+            </a>
+            <a href="booking.html"
+                class="flex-[1.5] flex items-center justify-center gap-2 bg-primary hover:bg-red-700 text-white py-4 rounded-2xl transition-all active:scale-95">
+                <span class="material-symbols-outlined text-xl">calendar_today</span>
+                <span class="text-[10px] font-headline font-light tracking-widest uppercase">Book Service</span>
+            </a>
+        </div>
+        <p
+            class="mt-3 text-[9px] font-headline font-light text-white/30 tracking-[0.2em] uppercase leading-relaxed text-center">
+            <span class="text-secondary font-bold">⚡ BOOK IN 10 SECONDS ON WHATSAPP</span><br />Instant confirmation for
+            Chikhali & Pune area.
+        </p>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
+
+</html>

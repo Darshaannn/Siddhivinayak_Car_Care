@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Our Services | Siddhivinayak Car Care</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,300;0,700;1,300;1,700&display=swap"
+        rel="stylesheet" />
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "background": "#050505",
+                        "surface": "#111111",
+                        "primary": "#E60023",
+                        "secondary": "#FABD00",
+                        "on-surface": "#E5E2E1",
+                        "outline": "#AF8784",
+                        "surface-container": "#1C1B1B",
+                        "surface-container-high": "#2A2A2A"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif Display", "serif"],
+                        "body": ["Noto Serif Display", "serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body
+    class="bg-background text-on-surface font-body font-light selection:bg-primary selection:text-white overflow-x-hidden">
+
+    <!-- Conversion Offer Strip -->
+    <div class="bg-secondary text-background py-2 text-center overflow-hidden relative z-[1002]">
+        <div class="flex items-center justify-center gap-3 animate-pulse">
+            <span class="material-symbols-outlined text-sm font-bold">local_fire_department</span>
+            <span class="text-[10px] font-headline font-bold uppercase tracking-[0.2em]">FREE CAR INSPECTION THIS WEEK -
+                VALID FOR FIRST 20 BOOKINGS</span>
+            <span class="material-symbols-outlined text-sm font-bold">local_fire_department</span>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header id="main-header"
+        class="fixed top-0 w-full z-50 bg-background/50 backdrop-blur-xl border-b border-white/5 transition-all duration-500">
+        <nav class="flex justify-between items-center px-6 py-5 max-w-7xl mx-auto">
+            <div class="flex items-center gap-2 group cursor-pointer">
+                <a href="index.html"
+                    class="text-2xl font-headline font-light tracking-tighter text-white italic group-hover:text-primary transition-colors">
+                    Siddhivinayak <span class="text-primary italic">Car Care</span>
+                </a>
+            </div>
+            <div class="hidden md:flex items-center gap-10 font-headline uppercase tracking-widest text-xs font-light">
+                <a class="text-white/60 hover:text-white transition-colors" href="index.html">Home</a>
+                <a class="text-primary" href="services.html">Services</a>
+                <a class="text-white/60 hover:text-white transition-colors" href="about.html">About</a>
+                <a class="text-white/60 hover:text-white transition-colors" href="reviews.html">Reviews</a>
+                <a class="text-white/60 hover:text-white transition-colors" href="contact.html">Contact</a>
+            </div>
+            <div class="flex items-center gap-6">
+                <button class="material-symbols-outlined text-white/80 hover:text-primary transition-all duration-300"
+                    style="font-variation-settings: 'opsz' 40">mail</button>
+                <a href="booking.html"
+                    class="bg-primary hover:bg-red-700 text-white px-7 py-3 rounded-full font-headline font-light text-sm tracking-tighter transition-all hover:scale-105 active:scale-95 shadow-2xl shadow-primary/20">
+                    BOOK SERVICE
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-24">
+        <!-- Services Hero -->
+        <section class="max-w-7xl mx-auto px-6 mb-32">
+            <div class="reveal-up opacity-0">
+                <div class="flex items-center gap-3 mb-8">
+                    <span
+                        class="text-[10px] font-headline font-light text-white/30 tracking-[0.4em] uppercase">ENGINEERED
+                        EXCELLENCE</span>
+                </div>
+                <h1
+                    class="text-7xl md:text-9xl font-headline font-light tracking-tighter leading-[0.85] text-white uppercase mb-10">
+                    Precision<br />
+                    <span class="text-primary italic">Services.</span>
+                </h1>
+                <p class="text-xl text-white/40 max-w-2xl font-light leading-relaxed">
+                    Elevating automotive performance through advanced diagnostics and precision engineering.
+                </p>
+            </div>
+        </section>
+
+        <!-- Core Engineering Catalog -->
+        <section class="max-w-7xl mx-auto px-6 mb-40">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8 reveal-up opacity-0">
+                <div>
+                    <h2 class="text-4xl font-headline font-light text-white uppercase tracking-tighter mb-4">CORE
+                        ENGINEERING <span class="text-primary italic">IN CHIKHALI</span></h2>
+                    <div class="w-20 h-1 bg-primary"></div>
+                </div>
+                <div class="text-[10px] font-headline font-light text-white/20 tracking-widest uppercase">Expert Garage
+                    /
+                    Calibration / Pune Maintenance</div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <!-- Large Feature Card: General Service -->
+                <div
+                    class="md:col-span-8 bg-surface rounded-[3rem] p-10 md:p-16 border border-white/5 relative overflow-hidden group bento-card reveal-up opacity-0">
+                    <div class="absolute inset-0 z-0 opacity-10 grayscale group-hover:opacity-20 transition-opacity">
+                        <img alt="Real Workshop Service" class="w-full h-full object-cover"
+                            src="Assests/WhatsApp%20Image%202026-03-28%20at%201.29.18%20PM%20(1).jpeg" />
+                    </div>
+                    <div class="relative z-10">
+                        <div
+                            class="inline-flex px-4 py-1 rounded-full bg-primary/10 border border-primary/20 text-[10px] font-light text-primary tracking-widest uppercase mb-8">
+                            Best for Oil Change & Engine Life</div>
+                        <h3 class="text-5xl font-headline font-light text-white mb-6 uppercase">General Service</h3>
+                        <p class="text-lg text-white/40 font-light leading-relaxed max-w-lg mb-12">Complete inspection,
+                            synthetic oil change, filter replacement, and 40-point performance check.</p>
+
+                        <div class="flex flex-wrap items-center gap-12 mb-12">
+                            <div>
+                                <div class="text-[10px] uppercase font-light text-white/20 tracking-widest mb-2">Starts
+                                    From</div>
+                                <div class="text-3xl font-headline font-light text-white">₹4,999</div>
+                            </div>
+                            <div>
+                                <div class="text-[10px] uppercase font-light text-white/20 tracking-widest mb-2">Time
+                                </div>
+                                <div class="text-3xl font-headline font-light text-white">4–6 Hours</div>
+                            </div>
+                        </div>
+
+                        <a href="booking.html"
+                            class="inline-flex items-center gap-4 bg-primary text-white px-10 py-5 rounded-2xl font-headline font-light uppercase tracking-widest text-sm hover:scale-105 transition-all shadow-xl shadow-primary/20">
+                            Book Now <span class="material-symbols-outlined">east</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Side Card: Engine Diagnostics -->
+                <div
+                    class="md:col-span-4 bg-surface rounded-[3rem] p-10 md:p-12 border border-white/5 flex flex-col justify-between group bento-card reveal-up opacity-0">
+                    <div>
+                        <span class="material-symbols-outlined text-secondary text-5xl mb-8">troubleshoot</span>
+                        <div class="text-[10px] uppercase font-light text-primary tracking-widest mb-4 font-headline">
+                            Best for Dashboard Warnings</div>
+                        <h3 class="text-3xl font-headline font-light text-white mb-6 uppercase">Engine Diagnostics</h3>
+                        <p class="text-sm text-white/40 font-light leading-relaxed mb-10">Advanced OBD-II scanning and
+                            technical analysis for pinpoint accuracy in performance issues.</p>
+                    </div>
+                    <div class="pt-8 border-t border-white/5 flex items-center justify-between">
+                        <div class="text-3xl font-headline font-light text-white italic">₹1,499</div>
+                        <button
+                            class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center group-hover:bg-primary group-hover:border-primary transition-all">
+                            <span class="material-symbols-outlined text-white">add</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Small Card: Brake Repair -->
+                <div
+                    class="md:col-span-4 bg-surface rounded-[3rem] p-10 border border-white/5 group bento-card reveal-up opacity-0">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-8">settings_input_component</span>
+                    <div
+                        class="inline-flex px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-[8px] font-light text-primary tracking-widest uppercase mb-4">
+                        For Safety & Stopping Power</div>
+                    <h4 class="text-2xl font-headline font-light text-white mb-4 uppercase">Brake Repair</h4>
+                    <p class="text-sm text-white/30 font-light mb-8">Pad replacement and rotor resurfacing using
+                        high-friction ceramic components.</p>
+                    <div class="text-3xl font-headline font-light text-white italic">₹2,999</div>
+                </div>
+
+                <!-- Small Card: Suspension -->
+                <div
+                    class="md:col-span-4 bg-surface rounded-[3rem] p-10 border border-white/5 group bento-card reveal-up opacity-0">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-8">rebase_edit</span>
+                    <div
+                        class="inline-flex px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-[8px] font-light text-primary tracking-widest uppercase mb-4">
+                        Ultimate Ride Comfort</div>
+                    <h4 class="text-2xl font-headline font-light text-white mb-4 uppercase">Suspension</h4>
+                    <p class="text-sm text-white/30 font-light mb-8">Shock absorber replacement and strut calibration
+                        for ultimate ride comfort and handling stability.</p>
+                    <div class="text-3xl font-headline font-light text-white italic">₹8,499</div>
+                </div>
+
+                <!-- Medium Card: Climate Control -->
+                <div
+                    class="md:col-span-8 bg-surface rounded-[3rem] p-10 md:p-12 border border-white/5 flex flex-col md:flex-row gap-10 items-center reveal-up opacity-0 bento-card">
+                    <div class="w-full md:w-1/2 aspect-video rounded-3xl overflow-hidden grayscale">
+                        <img alt="Precision Painting Preparation" class="w-full h-full object-cover"
+                            src="Assests/WhatsApp%20Image%202026-03-28%20at%201.29.18%20PM%20(2).jpeg" />
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <div
+                            class="inline-flex px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-[8px] font-light text-secondary tracking-widest uppercase mb-4">
+                            Fix Cooling Issues</div>
+                        <h4 class="text-4xl font-headline font-light text-white mb-4 uppercase">Climate Control (AC)
+                        </h4>
+                        <p class="text-sm text-white/40 font-light leading-relaxed mb-8">Refrigerant recharge, leak
+                            detection, and antibacterial treatment for clinical-grade cabin air.</p>
+                        <div class="flex items-center gap-6">
+                            <span class="text-3xl font-headline font-light text-white italic">₹2,499</span>
+                            <div class="w-px h-6 bg-white/10"></div>
+                            <span
+                                class="text-[10px] uppercase font-light text-secondary tracking-widest font-bold font-headline">2-3
+                                HOURS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Specialized Card: Battery Health -->
+                <div
+                    class="md:col-span-4 bg-background border border-white/10 rounded-[3rem] p-10 reveal-up opacity-0 group bento-card">
+                    <div
+                        class="inline-flex px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-[8px] font-light text-secondary tracking-widest uppercase mb-4">
+                        Health Check & Starts</div>
+                    <h4 class="text-2xl font-headline font-light text-white mb-4 uppercase">Battery Health</h4>
+                    <p class="text-sm text-white/40 font-light mb-10">Testing and replacement with high-CCA
+                        maintenance-free batteries.</p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-3xl font-headline font-light text-white italic">₹4,500</div>
+                        <button
+                            class="bg-white/5 hover:bg-white/10 text-[10px] font-light text-white px-6 py-3 rounded-full transition-all uppercase tracking-widest border border-white/10">Quick
+                            Book</button>
+                    </div>
+                </div>
+
+                <!-- Specialized Card: Alignment -->
+                <div class="md:col-span-8 bg-surface-container-high rounded-[3rem] p-12 reveal-up opacity-0 bento-card">
+                    <div class="flex flex-col md:flex-row justify-between mb-12 gap-8">
+                        <div>
+                            <h4 class="text-3xl font-headline font-light text-white uppercase mb-4 tracking-tighter">
+                                Wheel Alignment</h4>
+                            <p class="text-white/40 font-light italic">Precision alignment for better control and tire
+                                life.</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-6xl font-headline font-light text-white">GET QUOTE</div>
+                            <div class="text-[10px] uppercase text-secondary font-bold tracking-[0.2em] mt-2">FREE
+                                ESTIMATE
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full h-2 bg-white/5 rounded-full overflow-hidden relative">
+                        <div class="absolute inset-y-0 left-0 bg-gradient-to-r from-primary to-secondary w-[85%]"></div>
+                        <div id="alignment-pulse" class="absolute inset-y-0 right-[15%] w-10 bg-white/20 blur-md"></div>
+                    </div>
+                    <div class="flex justify-between mt-4">
+                        <span class="text-[10px] text-white/20 uppercase font-light tracking-widest">Precision
+                            Scale</span>
+                        <span class="text-[10px] text-primary uppercase font-light tracking-widest">99.9%
+                            ACCURACY</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Convenience Add-ons -->
+        <section class="py-40 bg-surface-container relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex items-center gap-8 mb-24 reveal-up opacity-0">
+                    <h2 class="text-4xl font-headline font-light text-white tracking-widest uppercase italic">
+                        CONVENIENCE
+                        ADD-ONS</h2>
+                    <div class="flex-1 h-px bg-white/10"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div
+                        class="bg-surface p-10 rounded-[2.5rem] border-l-2 border-primary reveal-up opacity-0 group hover:bg-neutral-900 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-3xl mb-8">local_shipping</span>
+                        <h4 class="text-xl font-headline font-light text-white mb-4 uppercase">Doorstep Service</h4>
+                        <p class="text-xs text-white/30 font-light leading-relaxed mb-10">Convenient servicing at your
+                            location</p>
+                        <div class="flex items-center justify-between pt-6 border-t border-white/5">
+                            <span class="text-sm font-light text-white/50 uppercase tracking-widest">₹499 <span
+                                    class="text-[8px]">ADD-ON</span></span>
+                            <span
+                                class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform">add_circle</span>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-surface p-10 rounded-[2.5rem] border-l-2 border-secondary reveal-up opacity-0 group hover:bg-neutral-900 transition-colors">
+                        <span class="material-symbols-outlined text-secondary text-3xl mb-8">garage</span>
+                        <h4 class="text-xl font-headline font-light text-white mb-4 uppercase">Pickup & Drop</h4>
+                        <p class="text-xs text-white/30 font-light leading-relaxed mb-10">We collect and deliver your
+                            car</p>
+                        <div class="flex items-center justify-between pt-6 border-t border-white/5">
+                            <span class="text-sm font-light text-white/50 uppercase tracking-widest">₹299 <span
+                                    class="text-[8px]">ADD-ON</span></span>
+                            <span
+                                class="material-symbols-outlined text-secondary group-hover:translate-x-2 transition-transform">add_circle</span>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-surface p-10 rounded-[2.5rem] border-l-2 border-primary reveal-up opacity-0 group hover:bg-neutral-900 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-3xl mb-8">emergency_share</span>
+                        <h4 class="text-xl font-headline font-light text-white mb-4 uppercase">24/7 Breakdown</h4>
+                        <p class="text-xs text-white/30 font-light leading-relaxed mb-10">Emergency roadside support</p>
+                        <div class="flex items-center justify-between pt-6 border-t border-white/5">
+                            <span class="text-xs font-light text-primary uppercase tracking-widest">Live Tracking
+                                Available</span>
+                            <span
+                                class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform">add_circle</span>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-surface p-10 rounded-[2.5rem] border-l-2 border-secondary reveal-up opacity-0 group hover:bg-neutral-900 transition-colors">
+                        <span class="material-symbols-outlined text-secondary text-3xl mb-8">assignment_turned_in</span>
+                        <h4 class="text-xl font-headline font-light text-white mb-4 uppercase">Insurance Claims</h4>
+                        <p class="text-xs text-white/30 font-light leading-relaxed mb-10">Hassle-free claim assistance
+                        </p>
+                        <div class="flex items-center justify-between pt-6 border-t border-white/5">
+                            <span class="text-sm font-light text-white/50 uppercase tracking-widest">FREE <span
+                                    class="text-[8px]">WITH SERVICE</span></span>
+                            <span
+                                class="material-symbols-outlined text-secondary group-hover:translate-x-2 transition-transform">add_circle</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workshop Precision Mapping -->
+        <section class="py-24 px-6 mb-32">
+            <div class="max-w-7xl mx-auto">
+                <div
+                    class="bg-surface rounded-[4rem] border border-white/5 overflow-hidden grid grid-cols-1 lg:grid-cols-12 reveal-up opacity-0 shadow-3xl">
+                    <div class="lg:col-span-7 h-[400px] lg:h-auto min-h-[400px] relative">
+                        <!-- Custom Styled Map -->
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.274191376!2d73.801648!3d18.651543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b7759d5718a3%3A0xc345719875bb15fb!2sSiddhivinayak%20Car%20Care!5e0!3m2!1sen!2sin!4v1711612345678!5m2!1sen!2sin"
+                            class="absolute inset-0 w-full h-full grayscale invert border-none opacity-60"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <div
+                            class="absolute inset-0 pointer-events-none bg-gradient-to-r from-surface via-transparent to-transparent hidden lg:block">
+                        </div>
+                        <div
+                            class="absolute inset-0 pointer-events-none bg-gradient-to-t from-surface via-transparent to-transparent lg:hidden">
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 p-12 md:p-16 flex flex-col justify-center">
+                        <div
+                            class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-primary/10 border border-primary/20 mb-8 w-fit">
+                            <span
+                                class="text-[10px] font-headline font-light text-primary tracking-widest uppercase">SITE
+                                CALIBRATION</span>
+                        </div>
+                        <h2
+                            class="text-4xl md:text-5xl font-headline font-light text-white uppercase mb-8 leading-tight">
+                            VISIT OUR<br /><span class="italic text-secondary">WORKSHOP</span></h2>
+                        <div class="space-y-8">
+                            <div class="flex gap-6">
+                                <span class="material-symbols-outlined text-primary text-2xl">location_on</span>
+                                <div>
+                                    <h4 class="text-white font-headline text-lg mb-1 uppercase">Location</h4>
+                                    <p class="text-white/40 font-light text-sm">Chikhali Spine Road, Pune, Maharashtra
+                                        411062</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6">
+                                <span class="material-symbols-outlined text-secondary text-2xl">route</span>
+                                <div>
+                                    <h4 class="text-white font-headline text-lg mb-1 uppercase">Connectivity</h4>
+                                    <p class="text-white/40 font-light text-sm">Easily accessible from Talawade & PCMC
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-12 pt-12 border-t border-white/5">
+                            <a href="https://maps.app.goo.gl/9Z4U6P5k8K8m8v7D9" target="_blank"
+                                class="inline-flex items-center gap-4 bg-white/5 hover:bg-white/10 text-white px-8 py-4 rounded-2xl font-headline font-light text-xs tracking-widest uppercase border border-white/10 transition-all">
+                                Open in Maps <span class="material-symbols-outlined text-sm">open_in_new</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="py-20 bg-background text-white overflow-hidden relative border-y border-white/5">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-12 relative z-10">
+                <div class="text-center stat-item opacity-0">
+                    <div class="text-6xl font-headline font-light text-white mb-2">15k+</div>
+                    <div class="text-[10px] font-light text-white/20 uppercase tracking-[0.3em]">Cars Revived</div>
+                </div>
+                <div class="text-center stat-item opacity-0">
+                    <div class="text-6xl font-headline font-light text-primary mb-2 italic">99%</div>
+                    <div class="text-[10px] font-light text-white/20 uppercase tracking-[0.3em]">Precision Rating</div>
+                </div>
+                <div class="text-center stat-item opacity-0">
+                    <div class="text-6xl font-headline font-light text-white mb-2">24</div>
+                    <div class="text-[10px] font-light text-white/20 uppercase tracking-[0.3em]">Master Techs</div>
+                </div>
+                <div class="text-center stat-item opacity-0">
+                    <div class="text-6xl font-headline font-light text-secondary mb-2 italic">4.9</div>
+                    <div class="text-[10px] font-light text-white/20 uppercase tracking-[0.3em]">Google Stars</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#050505] pt-32 pb-12 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-24 mb-32">
+            <div class="md:col-span-2">
+                <span
+                    class="text-4xl font-headline font-light text-white italic tracking-tighter mb-10 block cursor-pointer">
+                    SV<span class="text-primary not-italic">CC.</span>
+                </span>
+                <p class="text-white/30 text-lg font-light leading-relaxed max-w-sm mb-12">
+                    Precision Performance Engineering. We redefine automotive care through advanced technology and
+                    meticulous craftsmanship.
+                </p>
+                <div class="flex gap-10">
+                    <span
+                        class="material-symbols-outlined text-white/20 hover:text-white transition-colors cursor-pointer">public</span>
+                    <span
+                        class="material-symbols-outlined text-white/20 hover:text-white transition-colors cursor-pointer">share</span>
+                </div>
+            </div>
+            <div>
+                <h5 class="font-headline font-light text-white uppercase tracking-widest text-xs mb-10">Navigation</h5>
+                <ul class="space-y-4 font-light text-white/40">
+                    <li><a class="hover:text-white transition-colors" href="index.html">Home</a></li>
+                    <li><a class="text-white" href="services.html">Services</a></li>
+                    <li><a class="hover:text-white transition-colors" href="about.html">About</a></li>
+                    <li><a class="hover:text-white transition-colors" href="reviews.html">Reviews</a></li>
+                    <li><a class="hover:text-white transition-colors" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-headline font-light text-white uppercase tracking-widest text-xs mb-10">Workshop</h5>
+                <p class="text-white/30 text-xs mb-6 font-light leading-relaxed">Plot No. 42, Engineering
+                    Cluster,<br />Automotive Zone, MH 400001</p>
+                <p class="text-white font-headline font-light text-sm tracking-tighter transition-all">+91 99707 45411
+                </p>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto py-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8 px-6">
+            <div class="flex gap-12">
+                <a class="text-[10px] text-white/20 font-headline uppercase tracking-[0.3em] font-light hover:text-white transition-colors"
+                    href="#">Privacy Protocol</a>
+                <a class="text-[10px] text-white/20 font-headline uppercase tracking-[0.3em] font-light hover:text-white transition-colors"
+                    href="#">Terms of Use</a>
+            </div>
+            <p
+                class="text-[10px] text-white/20 font-headline uppercase tracking-[0.3em] font-light text-center md:text-right">
+                © 2026 Siddhivinayak Car Care. Precision Performance Engineering.</p>
+        </div>
+
+        <!-- Local SEO Anchors -->
+        <div class="max-w-7xl mx-auto px-6 py-8 flex flex-wrap gap-4 justify-center opacity-20">
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Car Service in Chikhali</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">•</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Garage in Talawade</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">•</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Car Repair Pune</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">•</span>
+            <span class="text-[8px] font-headline uppercase tracking-widest text-white">Multibrand Workshop PCMC</span>
+        </div>
+    </footer>
+
+    <!-- Sticky Bottom Conversion Bar -->
+    <div
+        class="fixed bottom-6 left-6 right-6 z-[100] md:bottom-10 lg:left-auto lg:right-10 lg:w-96 select-none text-center">
+        <div
+            class="bg-background/80 backdrop-blur-2xl border border-white/10 p-3 rounded-[2rem] shadow-4xl flex items-center justify-between gap-3">
+            <a href="tel:+919970745411"
+                class="flex-1 flex items-center justify-center gap-2 bg-white/5 hover:bg-white/10 text-white py-4 rounded-2xl transition-all active:scale-95">
+                <span class="material-symbols-outlined text-xl">call</span>
+                <span
+                    class="text-[10px] font-headline font-light tracking-widest uppercase hidden md:inline">Call</span>
+            </a>
+            <a href="https://wa.me/919970745411?text=I%20want%20to%20book%20a%20service%20for%20my%20car"
+                target="_blank"
+                class="flex-1 flex items-center justify-center gap-2 bg-green-500 hover:bg-green-600 text-white py-4 rounded-2xl transition-all active:scale-95">
+                <span class="material-symbols-outlined text-xl">chat</span>
+                <span
+                    class="text-[10px] font-headline font-light tracking-widest uppercase hidden md:inline">WhatsApp</span>
+            </a>
+            <a href="booking.html"
+                class="flex-[1.5] flex items-center justify-center gap-2 bg-primary hover:bg-red-700 text-white py-4 rounded-2xl transition-all active:scale-95">
+                <span class="material-symbols-outlined text-xl">calendar_today</span>
+                <span class="text-[10px] font-headline font-light tracking-widest uppercase">Book Service</span>
+            </a>
+        </div>
+        <p
+            class="mt-3 text-[9px] font-headline font-light text-white/30 tracking-[0.2em] uppercase leading-relaxed text-center">
+            <span class="text-secondary font-bold">⚡ BOOK IN 10 SECONDS ON WHATSAPP</span><br />Instant confirmation for
+            Chikhali & Pune area.
+        </p>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
+
+</html>
